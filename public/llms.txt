@@ -1,0 +1,10 @@
+# VeriSwarm
+
+> Autonomous 5-agent web verification & tamper-evident SHA-256 evidence orchestrator at the Cloudflare Edge.
+
+## API Endpoints
+- GET /health : Service telemetry & runtime health
+- GET /api/profiles : Supported mission profiles and fault-injection modes
+- POST /api/missions/run : Execute a live 5-agent verification DAG against a public URL
+- POST /api/traces/verify : Recompute and verify SHA-256 hash-chain integrity of an ExecutionTrace
+- POST /api/traces/diff : Deterministic regression diff between baseline and candidate traces

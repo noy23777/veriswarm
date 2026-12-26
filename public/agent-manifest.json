@@ -1,0 +1,25 @@
+{
+  "name": "VeriSwarm",
+  "version": "1.0.0",
+  "protocol": "veriswarm-edge-v1",
+  "agents": [
+    "PlannerAgent",
+    "ScoutAgent",
+    "InspectorAgent",
+    "GuardrailAuditorAgent",
+    "SynthesizerAgent"
+  ],
+  "endpoints": {
+    "health": "/health",
+    "profiles": "/api/profiles",
+    "runMission": "/api/missions/run",
+    "verifyTrace": "/api/traces/verify",
+    "diffTraces": "/api/traces/diff"
+  },
+  "guardrails": [
+    "ssrf_ipv4_ipv6_metadata",
+    "per_host_circuit_breaker",
+    "step_latency_budgets",
+    "sha256_evidence_chain"
+  ]
+}
